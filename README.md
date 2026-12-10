@@ -43,3 +43,9 @@ Or manually: clone and symlink the folders under `skills/` into your agent's ski
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## A task to try
+
+People overlook an enabled control. Inspect what signals that it is interactive and what feedback appears after activation.
+
+Open [dec-norman-principles](skills/dec-norman-principles/SKILL.md).
